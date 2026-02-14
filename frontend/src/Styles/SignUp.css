@@ -1,0 +1,24 @@
+label{
+    font-size:22px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+input{
+    height:37px;
+    width: 300px;
+    border:2px solid rgb(23, 23, 166);
+    background-color: rgb(32, 43, 81);
+    color:white;
+    font-size: 20px;
+    border-radius: 6px;
+}
+button{
+    align-items: center;
+    color:white;
+    background-color: rgb(32, 43, 81);
+    border-radius: 12px;
+    border: 1.7px solid white;
+    width:200px;
+    height:40px;
+    font-size: 18px;
+
+}

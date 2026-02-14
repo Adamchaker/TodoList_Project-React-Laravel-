@@ -1,0 +1,59 @@
+body {
+    background-color: rgb(20, 24, 40);
+    color: white;
+    transition: 0.3s;
+    margin:0;
+}
+nav {
+    display:flex;
+    justify-content:space-around;
+    align-items: center;
+    height: 60px;
+    border-radius:27px;
+    border:2px solid rgb(20, 24, 40);
+    background-color: rgb(32, 43, 81); 
+    color: white;
+}
+.links{
+    display:flex;
+    justify-content: center;
+    gap:20px;
+    align-items: center;
+}
+/* .links span:hover{
+    transform: scale(1.1);
+} */
+div span:hover{
+    cursor:pointer;
+}
+.logout:hover{
+    cursor: pointer;
+}
+footer{
+    height:222px;
+    width:100%;
+    
+}
+.dark {
+    background-color: white !important;
+    color: black !important;
+}
+.dark nav {
+    background-color: white !important;
+    color: black !important;
+}
+.dark footer {
+    background-color: white !important;
+    color: black !important;
+    position: absolute;
+    
+}
+.dark .links span {
+    border-color: black !important;
+}
+.dark img {
+    filter: invert(0); 
+}
+.dark, body {
+    transition: 0.3s;
+}
